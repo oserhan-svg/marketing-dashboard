@@ -1,8 +1,9 @@
 name: CI
 
+# Paused automatic CI while GitHub Actions quota is exhausted.
+# Run offline checks locally; restore push/PR triggers after quota recovery.
 on:
-  push:
-  pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
